@@ -130,4 +130,4 @@ plt.savefig(
 
 plt.close()
 
-print("Image enregistree sur le bureau !")
+print("Image enregistree sur le bureau")
