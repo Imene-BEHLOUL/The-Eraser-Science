@@ -86,4 +86,4 @@ plt.savefig(
 plt.close()
 
 # Afficher un message de confirmation
-print("Image enregistree sur le bureau !")
+print("Image enregistree sur le bureau ")
