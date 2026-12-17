@@ -105,4 +105,4 @@ animation.save(
 
 plt.close()
 
-print("Animation enregistree sur le bureau !")
+print("Animation enregistree sur le bureau ")
